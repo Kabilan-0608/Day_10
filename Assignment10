@@ -1,0 +1,31 @@
+1. The application is stable (requirements don’t change frequently)
+The same test cases are executed repeatedly.
+The project is large and needs faster execution.
+Tests need to run on multiple browsers
+
+2.driver.close()
+ Closes the current browser window
+ Used when multiple tabs/windows are open
+
+ driver.quit()
+ Closes all browser windows
+ Used to exit the browser fully
+
+3.
+Same code works for multiple browsers
+Easy to switch browsers (Chrome, Firefox, Edge)
+Follows object-oriented principles
+Makes code flexible and reusable.
+
+4.
+package selepractice;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+public class Selepractice {
+ public static void main(String[] args) {
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://www.google.com");
+		driver.close();
+		driver.quit(); 
+	}
+}
